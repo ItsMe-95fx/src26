@@ -94,14 +94,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
     "status": 2,
-    "version": 75,
+    "version": 76,
     "name": "Ultima",
     "internalName": "Ultima",
     "authors": [
       "RowdyRushya,Phisher98"
     ],
     "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
-    "fileSize": 536600,
+    "fileSize": 553195,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -109,6 +109,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-bad372099a247353cc1358acf85e34a6a4a0e828ebb31420175dda43dd91b9dc"
+    "fileHash": "sha256-ba405e0786e1eb85e1327467c745dbae3d49dc449312ffa15a6c3982f59f1558"
   }
 ]
